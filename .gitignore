@@ -34,3 +34,7 @@ _dashboard/
 # on every pack. Never hand-edit, never commit.
 mcpb/src/
 
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
